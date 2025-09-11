@@ -1,3 +1,3 @@
-module github.com/hive-bootcamp/go-first-floor-sprint-four
+module 4sprint5glava
 
-go 1.20
+go 1.25
